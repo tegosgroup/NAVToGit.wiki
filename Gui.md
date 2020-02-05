@@ -7,7 +7,7 @@ After importing the module:
 
 The structure of the GUI is simple. The upper part is about editing and selecting the desired configuration. In the lower part basic module functions can be started.
 
-Use the first combo box, to select a configuration. All previously saved configurations are available there. The currently selected configuration is stored in `config.json` file as active and is used as a base when the functions are executed. 
+Use the first combo box to select a configuration. All previously saved configurations are available there. The currently selected configuration is stored in `config.json` file as active and is used as a base when the functions are executed. 
 
 ### New Button
 Creates a new configuration. By creating the configuration with this Gui, it is automatically saved to the `config.json` file and can be used immediately after pressing Save.
@@ -20,6 +20,10 @@ Deletes the selected, active configuration.
 
 ### Import, Export, Selective Export
 Starts the corresponding functions. Please see [Basic Functions](https://github.com/tegosGroup/NAVToGit/wiki/Basic-Functions) for further details.
+#### Selective Export
+![selectiveexport](https://user-images.githubusercontent.com/60692534/73855463-677d8500-4834-11ea-9a99-0615747db52f.png)
+
+Only the objects within the given filters will be exported and copied to the Git-folder. You can filter on all fields with which you can filter in the finsql, for example ID, Date, Modified. 
 
 ## Configuration Parameters
 
