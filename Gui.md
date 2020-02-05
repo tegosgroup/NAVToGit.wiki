@@ -2,4 +2,34 @@
 ## Starting the Gui
 After importing the module:
 `Show-NavToGitGui`
-## 
+## Structure of the Gui
+> IMAGE
+
+The structure of the GUI is simple. The upper part is about editing and selecting the desired configuration. In the lower part basic module functions can be started.
+
+Use the first combo box, to select a configuration. All previously saved configurations are available there. The currently selected configuration is stored in `config.json` file as active and is used as a base when the functions are executed. 
+
+### New Button
+Creates a new configuration. By creating the configuration with this Gui, it is automatically saved to the `config.json` file and can be used immediately after pressing Save.
+
+### Edit Button
+Activates editing mode for the currently active configuration. 
+
+### Delete Button
+Deletes the selected, active configuration.
+
+### Import, Export, Selective Export
+Starts the corresponding functions. Please see Basic Functions for further details.
+
+## Configuration Parameters
+
+Config Parameter |  Description
+------------ | -------------
+NAV Version / RTC Path  | All NAV versions installed on the computer are displayed and can be selected. In addition, the corresponding path to the finsql.exe of the version is shown in the brackets behind.
+SQL Server Name | Specifies the used SQL Server, e.g. HOSTNAME\SERVERNAME.
+Database Name | The name of the NAV database.
+Tempfolder | For both import and export, a temporary folder is required in which the objects are saved for comparasion with the specified git directory and deleted afterwards. Here you can choose where the folder will be created at runtime. By default it is in the %temp% folder.
+Git Path | Here you can specify the folder of the desired git directory in which the objects are located.
+Authentication | The choice is between Windows or UserPassword authentication.
+Enable Third Party Fob Export | **Default:** false <br/> With this checkbox checked, you say that you want to export and import the areas of the ThirdPartyAreas.json. When exporting, the corresponding areas are exported as Fob and saved in an explicit Fob folder. On import, the ranges are imported as fob. 
+Compile Objects |  **Default:** false <br/> By checking this Box the imported objects will be compiled if possible.
