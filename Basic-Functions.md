@@ -1,6 +1,6 @@
 ### Import-FromGitToNav *-useConfig <ConfigName> -compile*
 Imports selected different objects from git repository to the NAV database.
-The parameter `useConfig` specifies the configuration which will be used. With given switch `compile` the imported objects will be compiled, if possible.
+The parameter `useConfig` specifies the configuration which will be used. With given switch `compile` the imported objects will be compiled, if possible. This switch overrides the current `CompileObjects` setting temporarily.
 
 ![import](https://user-images.githubusercontent.com/60692534/73855460-66e4ee80-4834-11ea-833e-def9efd122c7.png)
 
