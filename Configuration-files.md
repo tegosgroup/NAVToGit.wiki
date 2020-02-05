@@ -1,0 +1,1 @@
+All configuration can be found in `%APPDATA%\NavToGit`
