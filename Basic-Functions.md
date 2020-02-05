@@ -1,12 +1,13 @@
 ### Import-FromGitToNav *-useConfig <ConfigName> -compile*
 Imports selected different objects from git repository to the NAV database.
 The parameter `useConfig` specifies the configuration which will be used. With given switch `compile` the imported objects will be compiled, if possible.
-
+![import](https://user-images.githubusercontent.com/60692534/73855460-66e4ee80-4834-11ea-833e-def9efd122c7.png)
+![importchanges](https://user-images.githubusercontent.com/60692534/73855462-677d8500-4834-11ea-8625-538b825a3e04.png)
 ### Export-FromNAVToGit *-customFilter <Filter> -useConfig <ConfigName>*
 Without entering any parameter all objects of the active configuration will be exported. 
 The parameter `customFilter` hands over the filter of the objects which you want to export. Example: `Export-FromNAVToGit -customFilter “codeunit=ID=2..10;modified=No;table=ID=10..20”`
 The parameter `useConfig` specifies the configuration which will be used.
-
+![export](https://user-images.githubusercontent.com/60692534/73855458-66e4ee80-4834-11ea-92a4-5279aa4d4551.png)
 ### Show-AvailableNAVVersions
 All available Nav Versions with path to the related RoleTailoredClient will be shown.
 
