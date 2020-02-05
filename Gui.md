@@ -3,7 +3,7 @@
 After importing the module:
 `Show-NavToGitGui`
 ## Structure of the Gui
-> IMAGE
+![content](https://user-images.githubusercontent.com/60692534/73855139-ec1bd380-4833-11ea-855d-02998ea515ab.png)
 
 The structure of the GUI is simple. The upper part is about editing and selecting the desired configuration. In the lower part basic module functions can be started.
 
