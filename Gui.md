@@ -19,7 +19,7 @@ Activates editing mode for the currently active configuration.
 Deletes the selected, active configuration.
 
 ### Import, Export, Selective Export
-Starts the corresponding functions. Please see Basic Functions for further details.
+Starts the corresponding functions. Please see [Basic Functions](https://github.com/tegosGroup/NAVToGit/wiki/Basic-Functions) for further details.
 
 ## Configuration Parameters
 
