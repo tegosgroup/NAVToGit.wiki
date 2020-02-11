@@ -1,13 +1,20 @@
 NAVToGit allows you to synchronize databases between different system cultures. The script automatically converts all database objects into a configured shared database culture which can then be version controlled via git.
 
 Place a `RepoConfig.json` config file inside the root folder of your git database files to define the culture used for object export.
-```
-<GITFOLDER>
- |- <databasefolder>
- |   RepoConfig.json
- |   - codeunit
- |   - menusuite
-...
+```bash
+<gitfolder>
+│   .gitignore
+│
+├───<databasefolder>
+│   │   RepoConfig.json
+│   ├───codeunit
+│   ├───menusuite
+│   ├───page
+│   ├───query
+│   ├───report
+│   ├───table
+│   └───xmlport
+│
 ```
 
 ## RepoConfig.json
