@@ -37,7 +37,7 @@ This file is used to store different configurations to run the functions with.
 ```
 
 ## ThirdPartyIdAreas.json
-All ID areas defined will not be exported as txt to the git folder. If you enable `EnableThirdPartyFobExport`, one fob / ThirdParty will be created during export.
+All ID areas defined will not be exported as txt to the git folder. If you enable `EnableThirdPartyFobExport`, one fob / ThirdParty will be created during export. It is possible to store one ThirdPartyIdAreas.json for one Repo by creating this file in the repository. If this file is not given in repo, the central file from %appdata% will be used.
 
 ```json
 {
