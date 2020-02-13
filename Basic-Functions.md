@@ -15,6 +15,9 @@ The parameter `useConfig` specifies the configuration which will be used.
 
 ![export](https://user-images.githubusercontent.com/60692534/73855458-66e4ee80-4834-11ea-92a4-5279aa4d4551.png)
 
+### Get-FobForDelivery *-useConfig <ConfigName> -OutputPath <path>*
+The current database will be compared with the opened git commit. All changes will be exported into fobs  per object-type. The objects you have to delete when you deliver the project will be listed in a txt file. With useConfig you can decide which config to use. By entering OutputPath you can choose the path where the fobs will be exported to directly.
+
 ### Show-AvailableNAVVersions
 All available Nav Versions with path to the related RoleTailoredClient will be shown.
 
