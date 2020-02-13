@@ -61,3 +61,14 @@ All ID areas defined will not be exported as txt to the git folder. If you enabl
     ]
 }
 ```
+
+## RepoConfig.json
+The structure of the exported objects depends on the used system culture. This can lead to problems when people using different cultures are working in the same repository.
+To fix this problem the culture of the repository can be administrated with an RepoConfig.json in the Repository.
+If someone works in a different culture than the culture of the repository, the objects will be converted while exporting and importing.
+If the config file does not exist, the system culture will be used as default.
+```json
+{
+    "RepoCulture": "en-us"
+}
+```
