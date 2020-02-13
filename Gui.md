@@ -18,7 +18,7 @@ Activates editing mode for the currently active configuration.
 ### Delete Button
 Deletes the selected, active configuration.
 
-### Import, Export, Selective Export
+### Import, Export, Selective Export, Get Fobs For Delivery
 Starts the corresponding functions. Please see [Basic Functions](https://github.com/tegosGroup/NAVToGit/wiki/Basic-Functions) for further details.
 #### Selective Export
 ![selectiveexport](https://user-images.githubusercontent.com/60692534/73855463-677d8500-4834-11ea-9a99-0615747db52f.png)
