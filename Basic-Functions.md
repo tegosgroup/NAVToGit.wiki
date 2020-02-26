@@ -21,8 +21,8 @@ The current database will be compared with the opened git commit. All changes wi
 ### Show-AvailableNAVVersions
 All available Nav Versions with path to the related RoleTailoredClient will be shown.
 
-### Set-ActiveNAVToGitConfiguration *-useconfig <ConfigName>*
-The entered configuration in the parameter `useconfig` will be stored in the `config.json` as active. 
+### Set-ActiveNAVToGitConfiguration *-useConfig <ConfigName>*
+The entered configuration in the parameter `useConfig` will be stored in the `config.json` as active. 
 Starting the command without parameter will show all available configurations and call you to select one.
 
 ### Update-NAVToGit
