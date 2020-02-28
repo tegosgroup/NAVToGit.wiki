@@ -23,7 +23,9 @@ Starts the corresponding functions. Please see [Basic Functions](https://github.
 #### Selective Export
 ![selectiveexport](https://user-images.githubusercontent.com/60692534/73855463-677d8500-4834-11ea-9a99-0615747db52f.png)
 
-Only the objects within the given filters will be exported and copied to the Git-folder. You can filter on all fields with which you can filter in the finsql, for example ID, Date, Modified. 
+Only the objects within the given filters will be exported and copied to the Git-folder. You can filter on all fields with which you can filter in the finsql, for example ID, Date, Modified.
+
+**Attention:** The filters entered will be performed 1:1 by the module. ThirdPartyIDAreas will not be skipped and, if you did not specify otherwise in your given filter, ID areas greater than 2.000.000 will also not be skipped automatically!
 
 ## Configuration Parameters
 
