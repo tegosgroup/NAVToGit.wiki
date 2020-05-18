@@ -17,7 +17,7 @@ The parameter `useConfig` specifies the configuration which will be used.
 
 ### Get-FobForDelivery *-useConfig <ConfigName> -OutputPath <path>*
 The current database will be compared with the opened git commit. All changes will be exported into fobs  per object-type. The objects you have to delete when you deliver the project will be listed in a txt file. With useConfig you can decide which config to use. By entering OutputPath you can choose the path where the fobs will be exported to directly.
-> Due to technical limitations NAVToGit does **not** support *Get Fobs For Delivery* and *Third Party Fob Export* for NAV6 databases!
+> Due to technical limitations NAVToGit only supports a manual *Get Fobs For Delivery* and *Third Party Fob Export* for NAV6 databases!
 
 ### Show-AvailableNAVVersions
 All available Nav Versions with path to the related RoleTailoredClient will be shown.
