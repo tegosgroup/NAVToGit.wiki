@@ -13,4 +13,4 @@ See the other articles in this wiki for further details:
 [Working with databases of different language cultures](https://github.com/tegosGroup/NAVToGit/wiki/Working-with-databases-of-different-language-cultures)
 
 ### Notes regarding NAV6 support
-Due to technical limitations NAVToGit does **not** support *Get Fobs For Delivery* and *Third Party Fob Export* for NAV6 databases!
+Due to technical limitations NAVToGit does support only **manual** *Get Fobs For Delivery* and *Third Party Fob Export* for NAV6 databases!
