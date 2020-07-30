@@ -1,5 +1,8 @@
 ### Import-FromGitToNav *-useConfig <ConfigName> -compile*
 Imports selected different objects from git repository to the NAV database.
+> **In general it is highly recommended to use the "Standard" function and not use the `customfilter` to make sure, that NAV database and Git database are really in sync and no object has been forgotten.**
+
+You can either specify the imported objects beforehand by using the `customFilter` parameter and enter a filter which specifies the to be imported objects or you can select the to be imported objects after a comparison between NAV Database and Git Objects.
 The parameter `useConfig` specifies the configuration which will be used. With given switch `compile` the imported objects will be compiled, if possible. This switch overrides the current `CompileObjects` setting temporarily.
 
 ![import](https://user-images.githubusercontent.com/60692534/73855460-66e4ee80-4834-11ea-833e-def9efd122c7.png)
