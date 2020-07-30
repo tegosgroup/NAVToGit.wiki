@@ -3,7 +3,7 @@
 After importing the module:
 `Show-NavToGitGui`
 ## Structure of the Gui
-![image](https://user-images.githubusercontent.com/58514804/74413498-cf892800-4e3f-11ea-8af9-dade45505e2d.png)
+![image](https://user-images.githubusercontent.com/60692534/88889445-6c018400-d240-11ea-8100-d7040cdc6e75.png)
 
 The structure of the GUI is simple. The upper part is about editing and selecting the desired configuration. In the lower part basic module functions can be started.
 
@@ -18,8 +18,14 @@ Activates editing mode for the currently active configuration.
 ### Delete Button
 Deletes the selected, active configuration.
 
-### Import, Export, Selective Export, Get Fobs For Delivery
+### Import, Selective Import, Export, Selective Export, Get Fobs For Delivery
 Starts the corresponding functions. Please see [Basic Functions](https://github.com/tegosGroup/NAVToGit/wiki/Basic-Functions) for further details.
+#### Selective Import
+![selectiveimport](https://user-images.githubusercontent.com/60692534/88895693-24cbc100-d249-11ea-9267-44d1acd5ebfb.png)
+
+Only the objects within the given filters will be imported to the NAV database. You can only filter by ID, other filters are not supported.
+
+**Attention:** The filters entered will be performed 1:1 by the module. Incorrect use may lead to unsynced NAV - Git databases!
 #### Selective Export
 ![selectiveexport](https://user-images.githubusercontent.com/60692534/73855463-677d8500-4834-11ea-9a99-0615747db52f.png)
 
